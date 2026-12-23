@@ -6,26 +6,26 @@ cask "vybava" do
     end
   end
 
-  version "0.426.0"
+  version "0.427.0"
 
   on_macos do
     on_intel do
-      sha256 "b68444d267ff68d1596aa42bcc7d6551c828bf862c128744a2429e0011762ea5"
+      sha256 "878e5cbb322f3dc712e9172e174f0be183bf60093694bad9aac1a261199b9229"
       url "https://apps.fixit.app/releases/vybava-darwin-amd64/#{version}/vybava_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "14a5d612871a991a102c9f6bb1a811712c8d7d8da5f4af29a746d9ea663a3863"
+      sha256 "a39be6d6b484a7a1204d8c2357274c80df66b0c03f9f0456dfb8ec495127912a"
       url "https://apps.fixit.app/releases/vybava-darwin-arm64/#{version}/vybava_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "fbe39a70a979cffba1e0c3c4bc78003b6715a13d8b2de635eb725b9a3916be29"
+      sha256 "2aac523c147e218bda69b095154077ab73c7abece18d741f5e067203d532a08a"
       url "https://apps.fixit.app/releases/vybava-linux-amd64/#{version}/vybava_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "7f3f728d998722615b9017f7daebeb054153ce670ac4a6254f7b3767649b6a65"
+      sha256 "b8bcc55043d85d23eabe071c35421949b9fd404a7ff7c8aa555a3e389bd9414d"
       url "https://apps.fixit.app/releases/vybava-linux-arm64/#{version}/vybava_#{version}_linux_arm64.tar.gz"
     end
   end
